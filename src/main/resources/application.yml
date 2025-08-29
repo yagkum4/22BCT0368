@@ -1,0 +1,17 @@
+app:
+  name: Yagyesh Kumar
+  regNo: 22BCT0368
+  email: yagkum4@gmail.com
+  finalQuery: SELECT 1
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: null
+  jpa:
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
